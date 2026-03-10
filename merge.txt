@@ -1,1 +1,1 @@
-content of branchA 
+content of branchA and branchB
